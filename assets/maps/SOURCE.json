@@ -1,0 +1,12 @@
+{
+  "title": "Natural Earth land polygons",
+  "scale": "1:10,000,000",
+  "source_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_land.geojson",
+  "upstream_page": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/",
+  "license": "Public domain",
+  "terms_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "original_sha256": "1ac90796408bc6ad6911d69448485d3c4dbf2190370080368a09976e1c9f7416",
+  "downloaded_utc": "2026-11-01T18:51:09.239507+00:00",
+  "precision_note": "10m means 1:10 million scale, not ten-metre resolution. No detailed harbour structures are inferred.",
+  "transformation": "Lossless gzip compression of upstream WGS84 GeoJSON."
+}

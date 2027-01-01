@@ -1,0 +1,44 @@
+{
+  "name": "Radar sweep maintenance",
+  "duration": 101.0,
+  "fusion_period": 1.0,
+  "cycle_interval": 5.0,
+  "truth_step": 0.1,
+  "seed": 3805,
+  "vessels": [
+    {
+      "truth_id": "sweep-example",
+      "display_name": "Moving vessel",
+      "identity": "224000380",
+      "ais_class": "none",
+      "initial_state": [1700.0, 2.5, 800.0, 0.75]
+    }
+  ],
+  "sensors": [
+    {
+      "kind": "radar",
+      "name": "West radar",
+      "period": 2.5,
+      "offset": 0.38,
+      "blackout_windows": [[25.0, 101.0]]
+    },
+    {
+      "kind": "radar",
+      "name": "North radar",
+      "east": 400.0,
+      "north": -450.0,
+      "period": 4.0,
+      "offset": 0.51,
+      "blackout_windows": [[12.51, 12.51], [45.0, 101.0]]
+    },
+    {
+      "kind": "radar",
+      "name": "East radar",
+      "east": 700.0,
+      "north": 400.0,
+      "period": 5.0,
+      "offset": 0.11,
+      "blackout_windows": [[70.0, 101.0]]
+    }
+  ]
+}

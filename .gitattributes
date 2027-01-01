@@ -1,0 +1,11 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Keep archived data and graphics byte-exact.
+*.png binary
+*.ico binary
+*.gz binary
+*.sqlite binary
+*.bat text eol=crlf
+# The campaign checks the scenario hash before execution.
+docs/reproduction/*.json text eol=lf

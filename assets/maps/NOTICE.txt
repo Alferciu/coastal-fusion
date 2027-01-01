@@ -1,0 +1,52 @@
+OFFLINE SPANISH/PORTUGUESE CARTOGRAPHY — SOURCES AND REUSE
+
+iberia.sqlite
+  Spanish land-water boundaries, shoreline constructions and port areas:
+  Obra derivada de IGR_HIDROGRAFIA v1 2023 CC-BY 4.0 scne.es
+  Obra derivada de IGR-RT 2026 CC-BY 4.0 scne.es
+  Producers are credited through the Sistema Cartográfico Nacional (SCNE)
+  product register: https://www.scne.es/tablaProductos.php
+  IGN terms: https://www.ign.es/resources/licencia/Condiciones_licenciaUso_IGN.pdf
+  Licence: https://creativecommons.org/licenses/by/4.0/
+  IGR_HIDROGRAFIA v1 collections:
+  https://api-features.idee.es/collections/landwaterboundary
+  https://api-features.idee.es/collections/shorelineconstruction
+  IGR-RT collection: https://api-features.idee.es/collections/portarea
+  The map footer uses abbreviated credit to fit the viewing area. The in-app
+  map credits identify both products, and IBERIA_SOURCES.json provides the
+  full credit in its abstract, lineage and access-constraints metadata.
+
+  Portuguese mainland coastline: Direção-Geral do Território (DGT).
+  CC BY 4.0. https://www.dgterritorio.gov.pt/dados-abertos
+  Licence: https://creativecommons.org/licenses/by/4.0/
+  Source API: https://ogcapi.dgterritorio.gov.pt/collections/linha_costa
+
+  General land overview: Natural Earth, public domain, scale 1:10,000,000.
+  https://www.naturalearthdata.com/about/terms-of-use/
+  This overview is not detailed port cartography. "10m" means ten million,
+  not ten metres. Fine-scale coastal lines remain distinct from this land fill.
+
+  Transformations: select Iberia, Balearic/Canary Islands, Ceuta, Melilla and
+  the documented Spanish Mediterranean island/peninsula view areas;
+  remove elevation coordinates from
+  display-only shapes; clip; simplify at the documented display tolerances;
+  divide lines into spatially indexed parts. No missing structures are invented.
+  Exact source-page hashes, dates, URLs and transformations are retained in
+  IBERIA_SOURCES.json and the development preparation script.
+
+lisbon_structures.geojson.gz — SEPARATE ODbL DATASET
+  Contains mapped piers, breakwaters and groynes from OpenStreetMap.
+  © OpenStreetMap contributors. Open Database License (ODbL) 1.0.
+  https://www.openstreetmap.org/copyright
+  https://opendatacommons.org/licenses/odbl/1-0/
+  A copy of the licence is provided as ODbL-1.0.txt.
+
+  This derivative data file remains available in machine-readable GeoJSON under
+  ODbL 1.0. It preserves the OSM way identifiers and geometry. It is distributed
+  separately from the IGN/DGT SQLite atlas; its geometry is not merged into that
+  database. See OSM_LISBON_SOURCE.json for the precise request, timestamp, hashes,
+  bounds and transformation. No complete Portuguese harbour inventory is implied.
+
+All layers are display context for a simulated academic demonstrator. They are
+not a nautical chart, an aid to navigation, a guarantee of current structures,
+a sensor-detection guarantee, or input to association/estimation/GOSPA.

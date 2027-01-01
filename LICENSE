@@ -1,0 +1,87 @@
+Coastal Fusion Noncommercial License · Version 1.0
+English translation. The Spanish text in LICENSE.es.md prevails.
+
+Copyright © 2026–2027 Álvaro Fernández Ciudad, for his original contributions.
+
+1. Scope. Each rights holder ("licensor") grants the following permissions only
+for copyright and, where applicable, database rights they can license in
+material distributed with these terms ("covered material"). This includes the
+original parts of the source and executable program, interface, illustrations,
+documentation, scenarios and simulation examples unless otherwise indicated.
+Anyone exercising rights that depend on this permission must comply with
+these terms.
+
+2. Exclusions. Ideas, principles, algorithms as such, facts, numerical values
+themselves, scientific methods, standards, independent implementations and
+public domain material are outside the scope. Third-party code and resources,
+including libraries, schemas, components generated from them, geographical
+data and fonts, retain their own terms. The academic dissertation has a
+separate license. This license gives the licensor no rights in users' data,
+work or results. Where output reproduces protected material, the relevant
+rights must be respected.
+
+3. Permission. Permission is royalty-free, nonexclusive, worldwide and for
+the legal term of protection of each right, subject to compliance. You may
+view and study the published material. For personal use, education, teaching,
+academic research and reproduction of experiments, in each case for
+noncommercial purposes, you may download, reproduce, install, run, display,
+translate, adapt, correct and transform the material and extract and reuse
+covered databases. You may share it under section 5. Scientific findings may
+be communicated and published subject to rights in any material reproduced.
+
+4. Commercial reservation. Prior written permission from the relevant
+rights holders is required for any act subject to their rights aimed directly
+or indirectly at commercial advantage, compensation or a business purpose.
+This includes sale, rental, paid licensing, marketing copies or derivatives,
+integration into commercial products or solutions, internal business use,
+corporate R&D, product evaluation, hosted exploitation, commercial services,
+consultancy or training and work commissioned for these purposes.
+Mixed uses with a commercial purpose are included even when supplied free
+of charge. Institutional status creates no exemption. Ordinary pay, ordinary
+academic tuition or a grant without commercial consideration does not by
+itself establish a commercial purpose. Commissioned development with
+deliverables for business exploitation requires permission.
+
+5. Copies and improvements. For the noncommercial purposes in section 3,
+you may distribute, communicate to the public and make available copies
+of covered material, with or without changes, free of charge under these
+same terms. Include this license, its translation and applicable notices.
+Preserve attribution, origin and rights notices. Clearly identify changes
+with their date and the party responsible. Offer your contributions to
+covered material under these same terms without further restrictions on it.
+Each recipient receives permission directly from each licensor. Only share
+what you have rights to share. This permission alone does not authorize
+redistribution of a bundle containing third-party material. Comply with each
+set of terms separately. Independent works are outside this obligation.
+
+6. Preserved freedoms. These terms do not limit rights granted under other
+licenses for their own components. In particular you may modify, replace and
+relink LGPL libraries with compatible modified versions, use the resulting
+combination and reverse engineer the combination to debug those changes.
+Applicable statutory rights, including those concerning backup, observation,
+study, testing, error correction and interoperability, and applicable hosting
+service permissions to view and fork the repository are preserved. Nothing
+here restricts rights that cannot be waived. Pre-existing permissions
+remain in force on their own terms.
+
+7. Ownership and other licenses. Each holder retains their rights and may
+offer different terms, including commercial licenses, for their own work.
+Future term changes do not affect permissions already granted for copies
+received under their terms. Sharing improvements does not transfer ownership
+or by itself grant commercial rights in them. Rights not granted are reserved.
+No express patent or trademark license is granted, nor any right to present
+a modification as official or endorsed by the author.
+
+8. Compliance and warranties. Acts outside this grant require a separate legal
+basis. A breach ends the permission of the party in breach without affecting
+compliant recipients. Resumption requires written permission. Material is
+provided as is, with no promise of fitness, accuracy or availability.
+It is an experimental demonstrator without operational certification.
+Warranties and liability for damages arising from use are excluded only to
+the extent permitted by law. Non-excludable warranties and liabilities remain.
+
+9. Language and contact. If the translations differ, the Spanish version in
+LICENSE.es.md prevails to the extent allowed by law. Request commercial
+authorization from Álvaro Fernández Ciudad via https://github.com/Alferciu
+and the project at https://github.com/Alferciu/coastal-fusion. Neither
+a request nor silence constitutes authorization.

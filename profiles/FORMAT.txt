@@ -1,0 +1,51 @@
+Coastal Fusion sensor profiles
+====================================
+
+Copy one of the JSON profiles in this folder under a name of your choice.
+Change the identifier, manufacturer, model and sources, and review the
+values below. The Garmin and FLIR profiles are complete radar and EO/IR
+examples.
+
+In the Simulator, select “Open another profile…” under Sensors and choose the
+JSON file. Review the values and add the sensor to the scenario. You can also
+save the JSON file in the configured profiles folder and reopen the selector.
+You can edit an added sensor independently of the JSON file and other sensors.
+
+Required fields
+---------------
+schema_version  Integer 1.
+id              Unique identifier of 2 to 80 characters. It starts with a
+                lowercase letter or digit and also allows ".", "_" and "-".
+manufacturer    Name of the manufacturer or author of a simulation example.
+model           Name of the equipment or simulated model.
+kind            "radar", "ais" or "eoir".
+sources         One or more sources, each with "title", an HTTPS "url" and
+                "accessed". Use YYYY-MM-DD and add "revision" if known.
+
+Optional parameters
+-------------------
+The "verified_parameters" and "simulation_assumptions" groups can be empty.
+The first stores documented values. Each entry has "value", "source" (the
+zero-based source index) and "meaning" (what the value represents). The
+second stores assumed values, with "reason" as well as "value".
+Assign each parameter to a single group. Use finite JSON numbers and the
+units shown below. If you omit a parameter, the generic sensor value applies.
+
+Field                       Unit or range          Example   Typical use
+period                      seconds, > 0           5         Radar and EO/IR
+max_range_m                 metres, > 0            10000     Model limit
+fov_deg                     degrees, (0, 360]      360       Angular coverage
+bearing_std_deg             degrees, > 0           0.3       Radar and EO/IR
+range_std_m                 metres, > 0            12        Radar
+position_std_m              metres, > 0            8         AIS
+classification_accuracy     probability, [0, 1]    0.9       EO/IR
+classification_confidence   confidence, [0, 1]     0.9       EO/IR
+
+"specifications" can display additional technical specifications.
+"limitations" can list the profile's limitations, such as the absence of
+propagation models. These two fields are for documentation.
+
+The period refers to processed reports. For AIS, the simulation applies
+the transmission rules according to the vessel's configuration. The range
+limits the model, and the standard deviation describes its simulated noise.
+Identify each source's assumptions in the JSON file.

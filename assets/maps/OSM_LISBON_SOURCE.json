@@ -1,0 +1,22 @@
+{
+  "title": "Lisbon harbour structures",
+  "source": "OpenStreetMap contributors",
+  "url": "https://overpass-api.de/api/interpreter",
+  "query": "[out:json][timeout:35];way[\"man_made\"~\"^(pier|breakwater|groyne)$\"](38.60,-9.30,38.82,-8.95);out geom;",
+  "bounds": [
+    -9.3,
+    38.6,
+    -8.95,
+    38.82
+  ],
+  "features": 446,
+  "license": "ODbL 1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "© OpenStreetMap contributors",
+  "copyright_url": "https://www.openstreetmap.org/copyright",
+  "osm_base_timestamp": "2026-11-09T20:59:51Z",
+  "raw_sha256": "dc4351bf70cd5e8d1f7eb9dd3e0e92bf63db9cd62fc74f512f151a1d72727f45",
+  "derived_sha256": "a8a0894625be7e9ed71d301037d26a99b2cb261c2d9b523d609ac1f2d2250438",
+  "transformation": "Select way geometry for piers, breakwaters and groynes; retain OSM way identifiers and WGS84 coordinates. No inferred structures.",
+  "packaging": "Separate ODbL data file; not merged into the IGN/DGT SQLite database."
+}

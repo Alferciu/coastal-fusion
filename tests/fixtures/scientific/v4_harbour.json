@@ -1,0 +1,214 @@
+{
+  "name": "V4 fictional harbour departures and returns",
+  "duration": 1200,
+  "fusion_period": 5.0,
+  "fusion_start": 0.0,
+  "truth_step": 1.0,
+  "seed": 42,
+  "epoch": "2026-01-01T00:00:00+00:00",
+  "origin_latitude": 36.5,
+  "origin_longitude": -6.25,
+  "origin_height": 0.0,
+  "vessels": [
+    {
+      "truth_id": "v4-harbour-1",
+      "initial_state": [
+        -1000,
+        0,
+        3500,
+        0
+      ],
+      "identity": "224000001",
+      "classification": "Small boat",
+      "process_noise": 0.0,
+      "manoeuvres": [
+        {
+          "time": 20.0,
+          "east_velocity": 0.0,
+          "north_velocity": -5.0
+        },
+        {
+          "time": 260.0,
+          "east_velocity": 5.0,
+          "north_velocity": 0.0
+        },
+        {
+          "time": 540.0,
+          "east_velocity": 0.0,
+          "north_velocity": 5.0
+        },
+        {
+          "time": 780.0,
+          "east_velocity": -5.0,
+          "north_velocity": 0.0
+        },
+        {
+          "time": 1060.0,
+          "east_velocity": 0.0,
+          "north_velocity": 0.0
+        }
+      ]
+    },
+    {
+      "truth_id": "v4-harbour-2",
+      "initial_state": [
+        400,
+        0,
+        3300,
+        0
+      ],
+      "identity": "224000002",
+      "classification": "Small boat",
+      "process_noise": 0.0,
+      "manoeuvres": [
+        {
+          "time": 60.0,
+          "east_velocity": 0.0,
+          "north_velocity": -5.0
+        },
+        {
+          "time": 300.0,
+          "east_velocity": -5.0,
+          "north_velocity": 0.0
+        },
+        {
+          "time": 540.0,
+          "east_velocity": 0.0,
+          "north_velocity": 5.0
+        },
+        {
+          "time": 780.0,
+          "east_velocity": 5.0,
+          "north_velocity": 0.0
+        },
+        {
+          "time": 1020.0,
+          "east_velocity": 0.0,
+          "north_velocity": 0.0
+        }
+      ]
+    },
+    {
+      "truth_id": "v4-harbour-3",
+      "initial_state": [
+        -200,
+        0,
+        3500,
+        0
+      ],
+      "identity": "224000003",
+      "classification": "Small boat",
+      "process_noise": 0.0,
+      "manoeuvres": [
+        {
+          "time": 100.0,
+          "east_velocity": 0.0,
+          "north_velocity": -5.0
+        },
+        {
+          "time": 600.0,
+          "east_velocity": 0.0,
+          "north_velocity": 5.0
+        },
+        {
+          "time": 1100.0,
+          "east_velocity": 0.0,
+          "north_velocity": 0.0
+        }
+      ]
+    }
+  ],
+  "sensors": [
+    {
+      "kind": "radar",
+      "name": "RADAR 1",
+      "enabled": true,
+      "node_id": "a039dcd3-9843-5eff-adfb-cec6656137b5",
+      "east": -2500,
+      "north": 3000,
+      "heading_deg": 0.0,
+      "period": 5.0,
+      "offset": 0.0,
+      "max_range_m": 15000,
+      "fov_deg": 360,
+      "bearing_std_deg": 0.3,
+      "range_std_m": 10.0,
+      "position_std_m": 8.0,
+      "loss_probability": 0.0,
+      "channel_loss_probability": 0.0,
+      "send_delay": 0.0,
+      "delay": 0.0,
+      "delay_jitter": 0.0,
+      "blackout_windows": [],
+      "delay_windows": [],
+      "classification_accuracy": 0.9,
+      "classification_confidence": 0.9
+    },
+    {
+      "kind": "ais",
+      "name": "AIS 2",
+      "enabled": true,
+      "node_id": "83524270-9f29-5ff0-ae3d-143700bd1ad8",
+      "east": 2500,
+      "north": 3000,
+      "heading_deg": 0.0,
+      "period": 6.0,
+      "offset": 0.0,
+      "max_range_m": 15000,
+      "fov_deg": 360,
+      "bearing_std_deg": 0.3,
+      "range_std_m": 10.0,
+      "position_std_m": 8.0,
+      "loss_probability": 0.0,
+      "channel_loss_probability": 0.0,
+      "send_delay": 0.0,
+      "delay": 0.0,
+      "delay_jitter": 0.0,
+      "blackout_windows": [],
+      "delay_windows": [],
+      "classification_accuracy": 0.9,
+      "classification_confidence": 0.9
+    },
+    {
+      "kind": "eoir",
+      "name": "EOIR 3",
+      "enabled": true,
+      "node_id": "4a7219d5-9ee1-58dd-aafb-49f63f3f2c9a",
+      "east": -1000,
+      "north": 3900,
+      "heading_deg": 0.0,
+      "period": 4.0,
+      "offset": 0.0,
+      "max_range_m": 15000,
+      "fov_deg": 360,
+      "bearing_std_deg": 0.3,
+      "range_std_m": 10.0,
+      "position_std_m": 8.0,
+      "loss_probability": 0.0,
+      "channel_loss_probability": 0.0,
+      "send_delay": 0.0,
+      "delay": 0.0,
+      "delay_jitter": 0.0,
+      "blackout_windows": [],
+      "delay_windows": [],
+      "classification_accuracy": 0.9,
+      "classification_confidence": 0.9
+    }
+  ],
+  "tracking": {
+    "process_noise": 0.08,
+    "gate": 5.0,
+    "confirmation_hits": 3,
+    "timeout": 25.0,
+    "initial_velocity_std": 8.0,
+    "eoir_gate": 3.0
+  },
+  "metrics": {
+    "p": 2.0,
+    "cutoff": 100.0
+  },
+  "map_settings": {
+    "kind": "iberia"
+  },
+  "interactive": true
+}

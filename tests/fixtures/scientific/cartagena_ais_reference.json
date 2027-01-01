@@ -1,0 +1,506 @@
+{
+  "format": "coastal-fusion-cartagena-ais-v1",
+  "date": "2026-11-14",
+  "configuration_sha256": "aa290cdb25d17caca9f9efe616b7fa2e111dc81b5a012e728adc99828eb637f3",
+  "scientific_sha256": "6e0217404c93b40b437df08ceb5e7f07d2b2faf71477944ae8c1e9efe26e7dc3",
+  "configuration": {
+    "name": "Cartagena · demostración de seis embarcaciones",
+    "duration": 180,
+    "fusion_period": 5.0,
+    "fusion_start": 0.0,
+    "truth_step": 1.0,
+    "seed": 42,
+    "epoch": "2026-01-01T00:00:00+00:00",
+    "origin_latitude": 37.58,
+    "origin_longitude": -0.983,
+    "origin_height": 0.0,
+    "vessels": [
+      {
+        "truth_id": "entering",
+        "initial_state": [
+          -88.34,
+          0.4142813272994959,
+          -832.413,
+          5.985680494467689
+        ],
+        "identity": "224000001",
+        "classification": "Large ship",
+        "process_noise": 0.0,
+        "manoeuvres": [],
+        "waypoints": [
+          {
+            "east": 0.0,
+            "north": 443.954,
+            "speed": 6
+          }
+        ],
+        "display_name": "Entrada a Cartagena",
+        "ais_class": "A"
+      },
+      {
+        "truth_id": "leaving",
+        "initial_state": [
+          -220.825,
+          -0.00013064428350226414,
+          110.991,
+          -4.999999998293207
+        ],
+        "identity": "224000002",
+        "classification": "Large ship",
+        "process_noise": 0.0,
+        "manoeuvres": [],
+        "waypoints": [
+          {
+            "east": -220.854,
+            "north": -998.893,
+            "speed": 5
+          }
+        ],
+        "display_name": "Salida de Cartagena",
+        "ais_class": "A"
+      },
+      {
+        "truth_id": "crossing-east",
+        "initial_state": [
+          -839.19,
+          4.999999997039166,
+          -443.912,
+          -0.00017207074452071762
+        ],
+        "identity": "224000003",
+        "classification": "Small boat",
+        "process_noise": 0.0,
+        "manoeuvres": [],
+        "waypoints": [
+          {
+            "east": 265.007,
+            "north": -443.95,
+            "speed": 5
+          }
+        ],
+        "display_name": "Cruce hacia el este",
+        "ais_class": "B_SO"
+      },
+      {
+        "truth_id": "crossing-north",
+        "initial_state": [
+          -397.533,
+          0.0002362362183746282,
+          -910.096,
+          4.999999994419245
+        ],
+        "identity": "224000004",
+        "classification": "Small boat",
+        "process_noise": 0.0,
+        "manoeuvres": [],
+        "waypoints": [
+          {
+            "east": -397.49,
+            "north": 0.01,
+            "speed": 5
+          }
+        ],
+        "display_name": "Cruce hacia el norte",
+        "ais_class": "B_CS"
+      },
+      {
+        "truth_id": "turning",
+        "initial_state": [
+          88.341,
+          -4.999999999819807,
+          -943.401,
+          4.244914592065043e-05
+        ],
+        "identity": "224000005",
+        "classification": "Small boat",
+        "process_noise": 0.0,
+        "manoeuvres": [],
+        "waypoints": [
+          {
+            "east": -265.023,
+            "north": -943.398,
+            "speed": 5
+          },
+          {
+            "east": -265.0,
+            "north": -221.973,
+            "speed": 5
+          }
+        ],
+        "display_name": "Giro de noventa grados",
+        "ais_class": "none"
+      },
+      {
+        "truth_id": "recovery",
+        "initial_state": [
+          -706.757,
+          4.999999999385901,
+          -1276.337,
+          -7.836444691164995e-05
+        ],
+        "identity": "224000006",
+        "classification": "Small boat",
+        "process_noise": 0.0,
+        "manoeuvres": [],
+        "waypoints": [
+          {
+            "east": 441.723,
+            "north": -1276.355,
+            "speed": 5
+          }
+        ],
+        "display_name": "Ausencia y recuperación",
+        "ais_class": "B_SO"
+      }
+    ],
+    "sensors": [
+      {
+        "kind": "radar",
+        "name": "Radar Cartagena",
+        "enabled": true,
+        "node_id": "b77f1a60-e38b-5a2b-8d68-fd8860df38e1",
+        "east": 1854.733,
+        "north": 976.907,
+        "heading_deg": 220,
+        "period": 5,
+        "offset": 0.0,
+        "max_range_m": 8000,
+        "fov_deg": 270,
+        "bearing_std_deg": 0.3,
+        "range_std_m": 10.0,
+        "position_std_m": 8.0,
+        "loss_probability": 0.0,
+        "channel_loss_probability": 0.0,
+        "send_delay": 0.0,
+        "delay": 0.0,
+        "delay_jitter": 0.0,
+        "blackout_windows": [],
+        "delay_windows": [],
+        "classification_accuracy": 0.9,
+        "classification_confidence": 0.9
+      },
+      {
+        "kind": "ais",
+        "name": "Receptor AIS Cartagena",
+        "enabled": true,
+        "node_id": "1cf537c6-a5ae-53f2-9457-0704a7de9d2e",
+        "east": 132.454,
+        "north": 2663.731,
+        "heading_deg": 180,
+        "period": 5,
+        "offset": 0.0,
+        "max_range_m": 8000,
+        "fov_deg": 360,
+        "bearing_std_deg": 0.3,
+        "range_std_m": 10.0,
+        "position_std_m": 8.0,
+        "loss_probability": 0.0,
+        "channel_loss_probability": 0.0,
+        "send_delay": 0.0,
+        "delay": 0.0,
+        "delay_jitter": 0.0,
+        "blackout_windows": [],
+        "delay_windows": [],
+        "classification_accuracy": 0.9,
+        "classification_confidence": 0.9
+      },
+      {
+        "kind": "eoir",
+        "name": "EO/IR Cartagena",
+        "enabled": true,
+        "node_id": "80eb8b1a-7f8f-511d-b69b-979111902f2b",
+        "east": -1059.809,
+        "north": 1276.437,
+        "heading_deg": 150,
+        "period": 5,
+        "offset": 0.0,
+        "max_range_m": 8000,
+        "fov_deg": 100,
+        "bearing_std_deg": 0.4,
+        "range_std_m": 10.0,
+        "position_std_m": 8.0,
+        "loss_probability": 0.0,
+        "channel_loss_probability": 0.0,
+        "send_delay": 0.0,
+        "delay": 0.0,
+        "delay_jitter": 0.0,
+        "blackout_windows": [],
+        "delay_windows": [],
+        "classification_accuracy": 1,
+        "classification_confidence": 0.9
+      }
+    ],
+    "tracking": {
+      "process_noise": 0.08,
+      "gate": 5.0,
+      "confirmation_hits": 3,
+      "timeout": 25.0,
+      "initial_velocity_std": 8.0,
+      "eoir_gate": 3.0
+    },
+    "metrics": {
+      "p": 2.0,
+      "cutoff": 100.0
+    },
+    "map_settings": {
+      "kind": "iberia"
+    },
+    "control_events": [
+      {
+        "time": 45,
+        "action": "availability",
+        "vessel_id": "entering",
+        "kind": "radar",
+        "available": false
+      },
+      {
+        "time": 75,
+        "action": "availability",
+        "vessel_id": "entering",
+        "kind": "radar",
+        "available": true
+      },
+      {
+        "time": 70,
+        "action": "availability",
+        "vessel_id": "recovery",
+        "kind": "radar",
+        "available": false
+      },
+      {
+        "time": 110,
+        "action": "availability",
+        "vessel_id": "recovery",
+        "kind": "radar",
+        "available": true
+      },
+      {
+        "time": 70,
+        "action": "availability",
+        "vessel_id": "recovery",
+        "kind": "ais",
+        "available": false
+      },
+      {
+        "time": 110,
+        "action": "availability",
+        "vessel_id": "recovery",
+        "kind": "ais",
+        "available": true
+      },
+      {
+        "time": 70,
+        "action": "availability",
+        "vessel_id": "recovery",
+        "kind": "eoir",
+        "available": false
+      },
+      {
+        "time": 110,
+        "action": "availability",
+        "vessel_id": "recovery",
+        "kind": "eoir",
+        "available": true
+      }
+    ]
+  },
+  "snapshot_count": 37,
+  "report_count": 480,
+  "report_counts_by_kind": {
+    "radar": 208,
+    "ais": 58,
+    "eoir": 214
+  },
+  "association_counts": {
+    "new_candidate": 7,
+    "candidate_update": 19,
+    "unassociated": 14,
+    "ambiguous": 105,
+    "confirmed_update": 240,
+    "attribute_update": 95
+  },
+  "rate_settings_checked": [
+    1,
+    10
+  ],
+  "equal_scientific_payload": true,
+  "normalisation": "Only generated capture and execution identifiers and reception wall time are normalized. Values retain full precision and all report and metric fields are compared.",
+  "versions": {
+    "python": "3.14.5",
+    "stonesoup": "1.9.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "protobuf": "7.36.2"
+  },
+  "selected_metrics": {
+    "0.0": {
+      "time": 0.0,
+      "gospa": 173.20508075688772,
+      "localisation": 0.0,
+      "missed": 30000.0,
+      "false": 0.0,
+      "truth_count": 6,
+      "confirmed_count": 0,
+      "candidate_count": 6,
+      "received_count": 17,
+      "admitted_count": 17,
+      "rejected_count": 0,
+      "dropped_count": 0
+    },
+    "10.0": {
+      "time": 10.0,
+      "gospa": 39.70157110725641,
+      "localisation": 1576.2147483845374,
+      "missed": 0.0,
+      "false": 0.0,
+      "truth_count": 6,
+      "confirmed_count": 6,
+      "candidate_count": 0,
+      "received_count": 43,
+      "admitted_count": 43,
+      "rejected_count": 0,
+      "dropped_count": 0
+    },
+    "65.0": {
+      "time": 65.0,
+      "gospa": 25.174505223386262,
+      "localisation": 633.7557132423022,
+      "missed": 0.0,
+      "false": 0.0,
+      "truth_count": 6,
+      "confirmed_count": 6,
+      "candidate_count": 0,
+      "received_count": 186,
+      "admitted_count": 186,
+      "rejected_count": 0,
+      "dropped_count": 0
+    },
+    "95.0": {
+      "time": 95.0,
+      "gospa": 76.4712222221393,
+      "localisation": 847.8478281478132,
+      "missed": 5000.0,
+      "false": 0.0,
+      "truth_count": 6,
+      "confirmed_count": 5,
+      "candidate_count": 0,
+      "received_count": 253,
+      "admitted_count": 253,
+      "rejected_count": 0,
+      "dropped_count": 0
+    },
+    "120.0": {
+      "time": 120.0,
+      "gospa": 17.20523452940769,
+      "localisation": 296.02009521192264,
+      "missed": 0.0,
+      "false": 0.0,
+      "truth_count": 6,
+      "confirmed_count": 6,
+      "candidate_count": 0,
+      "received_count": 318,
+      "admitted_count": 318,
+      "rejected_count": 0,
+      "dropped_count": 0
+    },
+    "130.0": {
+      "time": 130.0,
+      "gospa": 24.49065911233487,
+      "localisation": 599.7923837565911,
+      "missed": 0.0,
+      "false": 0.0,
+      "truth_count": 6,
+      "confirmed_count": 6,
+      "candidate_count": 0,
+      "received_count": 344,
+      "admitted_count": 344,
+      "rejected_count": 0,
+      "dropped_count": 0
+    },
+    "180.0": {
+      "time": 180.0,
+      "gospa": 17.184830069252502,
+      "localisation": 295.3183845090849,
+      "missed": 0.0,
+      "false": 0.0,
+      "truth_count": 6,
+      "confirmed_count": 6,
+      "candidate_count": 0,
+      "received_count": 480,
+      "admitted_count": 480,
+      "rejected_count": 0,
+      "dropped_count": 0
+    }
+  },
+  "ais_origins_by_communicated_identity": {
+    "224000001": [
+      0.0,
+      10.0,
+      20.0,
+      30.0,
+      40.0,
+      50.0,
+      60.0,
+      70.0,
+      80.0,
+      90.0,
+      100.0,
+      110.0,
+      120.0,
+      130.0,
+      140.0,
+      150.0,
+      160.0,
+      170.0,
+      180.0
+    ],
+    "224000002": [
+      0.0,
+      10.0,
+      20.0,
+      30.0,
+      40.0,
+      50.0,
+      60.0,
+      70.0,
+      80.0,
+      90.0,
+      100.0,
+      110.0,
+      120.0,
+      130.0,
+      140.0,
+      150.0,
+      160.0,
+      170.0,
+      180.0
+    ],
+    "224000003": [
+      0.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0,
+      150.0,
+      180.0
+    ],
+    "224000004": [
+      0.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0,
+      150.0,
+      180.0
+    ],
+    "224000005": [],
+    "224000006": [
+      0.0,
+      30.0,
+      60.0,
+      120.0,
+      150.0,
+      180.0
+    ]
+  }
+}

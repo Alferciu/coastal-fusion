@@ -1,0 +1,138 @@
+{
+  "name": "Cartagena · evaluación integral",
+  "duration": 290,
+  "fusion_start": 0,
+  "truth_step": 1,
+  "seed": 6017,
+  "epoch": "2026-01-01T00:00:00+00:00",
+  "origin_latitude": 37.58,
+  "origin_longitude": -0.983,
+  "origin_height": 0,
+  "map_settings": {"kind": "iberia"},
+  "live_limits": {"max_speed": 15, "max_acceleration": 0.5, "max_turn_rate_deg": 8},
+  "tracking": {
+    "process_noise": 0.08,
+    "gate": 5,
+    "confirmation_hits": 3,
+    "timeout": 25,
+    "initial_velocity_std": 8,
+    "eoir_gate": 3
+  },
+  "metrics": {"p": 2, "cutoff": 100},
+  "vessels": [
+    {
+      "truth_id": "service",
+      "identity": "224017101",
+      "display_name": "Lancha de servicio",
+      "classification": "Small boat",
+      "ais_class": "A",
+      "initial_state": [-710, 7.1, -2180, 0]
+    },
+    {
+      "truth_id": "crossing",
+      "identity": "224017102",
+      "display_name": "Pesquero de través",
+      "classification": "Small boat",
+      "ais_class": "B_SO",
+      "navigation_status": "fishing",
+      "initial_state": [-180, 0, -2900, 8.4]
+    },
+    {
+      "truth_id": "tender",
+      "identity": "224017103",
+      "display_name": "Auxiliar en convoy",
+      "classification": "Small boat",
+      "ais_class": "B_CS",
+      "initial_state": [-870, 7, -2230, 0]
+    },
+    {
+      "truth_id": "anchored",
+      "identity": "224017104",
+      "display_name": "Mercante fondeado",
+      "classification": "Large ship",
+      "ais_class": "A",
+      "navigation_status": "at_anchor",
+      "initial_state": [800, 0, -3200, 0]
+    }
+  ],
+  "sensors": [
+    {
+      "kind": "radar",
+      "name": "Radar de la dársena",
+      "node_id": "d6254131-84a2-51eb-8612-a52b55b1267d",
+      "east": 1854.733,
+      "north": 976.907,
+      "heading_deg": 213,
+      "fov_deg": 115,
+      "max_range_m": 6500,
+      "period": 4,
+      "offset": 0.5,
+      "range_std_m": 12,
+      "bearing_std_deg": 0.35,
+      "send_delay": 0.1,
+      "delay": 0.35,
+      "delay_jitter": 0.12,
+      "channel_loss_probability": 0.02,
+      "blackout_windows": [[108, 122], [166, 206]]
+    },
+    {
+      "kind": "ais",
+      "name": "AIS de la dársena",
+      "node_id": "9b9ecf28-a098-5765-8b73-00205dbdfdcc",
+      "east": 132.454,
+      "north": 2663.731,
+      "max_range_m": 9000,
+      "position_std_m": 9,
+      "send_delay": 0.05,
+      "delay": 0.25,
+      "delay_jitter": 0.08,
+      "blackout_windows": [[166, 206]]
+    },
+    {
+      "kind": "ais",
+      "name": "AIS del dique oeste",
+      "node_id": "22ad05df-df40-5227-ab9d-b40a6bc2732c",
+      "east": -1059.809,
+      "north": 1276.437,
+      "max_range_m": 8500,
+      "position_std_m": 9,
+      "send_delay": 0.05,
+      "delay": 0.55,
+      "delay_jitter": 0.16,
+      "channel_loss_probability": 0.03,
+      "blackout_windows": [[166, 206]],
+      "delay_windows": [{"start": 128, "end": 146, "delay": 7.2}]
+    },
+    {
+      "kind": "eoir",
+      "name": "EO/IR de la bocana",
+      "node_id": "0c404cb3-5a88-5cb7-9f3e-ac4be29b19a8",
+      "east": -1059.809,
+      "north": 1276.437,
+      "heading_deg": 155,
+      "fov_deg": 85,
+      "max_range_m": 6200,
+      "period": 7,
+      "offset": 2,
+      "bearing_std_deg": 0.65,
+      "send_delay": 0.15,
+      "delay": 0.6,
+      "delay_jitter": 0.15,
+      "classification_accuracy": 0.93,
+      "classification_confidence": 0.9,
+      "blackout_windows": [[166, 206]]
+    }
+  ],
+  "control_events": [
+    {"time": 95, "action": "course", "vessel_id": "service", "heading_deg": 100, "speed": 9.6},
+    {"time": 99, "action": "course", "vessel_id": "crossing", "heading_deg": 65, "speed": 5.6},
+    {"time": 167, "action": "course", "vessel_id": "service", "heading_deg": 192, "speed": 9.6},
+    {"time": 224, "action": "course", "vessel_id": "service", "heading_deg": 216, "speed": 6},
+    {"time": 235, "action": "availability", "vessel_id": "tender", "kind": "radar", "available": false},
+    {"time": 235, "action": "availability", "vessel_id": "tender", "kind": "ais", "available": false},
+    {"time": 235, "action": "availability", "vessel_id": "tender", "kind": "eoir", "available": false},
+    {"time": 251, "action": "availability", "vessel_id": "tender", "kind": "radar", "available": true},
+    {"time": 251, "action": "availability", "vessel_id": "tender", "kind": "ais", "available": true},
+    {"time": 251, "action": "availability", "vessel_id": "tender", "kind": "eoir", "available": true}
+  ]
+}

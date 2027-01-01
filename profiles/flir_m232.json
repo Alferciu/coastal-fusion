@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "flir-m232",
+  "manufacturer": "FLIR",
+  "model": "M232",
+  "kind": "eoir",
+  "sources": [{"title": "FLIR M232 — Specifications & Resources", "url": "https://marine.flir.com/en-us/marine-cameras/fixed-mount/flir-m232", "accessed": "2026-11-02", "revision": "Online manufacturer product page; revision not stated"}],
+  "specifications": {"horizontal_field_of_view_deg": 24, "vertical_field_of_view_deg": 18, "detector_pixels": [320, 240], "video_refresh_hz": 9, "pan_deg": 360},
+  "verified_parameters": {
+    "fov_deg": {"value": 24, "source": 0, "meaning": "Horizontal optical field of view; pan travel is not simultaneous coverage."}
+  },
+  "simulation_assumptions": {
+    "max_range_m": {"value": 1500, "reason": "Configurable scenario limit, not a manufacturer range or detection guarantee."},
+    "period": {"value": 4, "reason": "Synthetic direction/classification products every four seconds; 9 Hz video does not specify processed-product cadence."},
+    "bearing_std_deg": {"value": 0.3, "reason": "Synthetic bearing uncertainty; neither pixel resolution nor field of view defines its standard deviation."},
+    "classification_accuracy": {"value": 0.9, "reason": "Synthetic classifier accuracy; no manufacturer classifier performance is claimed."},
+    "classification_confidence": {"value": 0.9, "reason": "Synthetic communicated classification confidence, not an equipment specification."}
+  },
+  "limitations": ["No image generation, image detector or physical optical performance model.", "The simulated sensor is fixed at the chosen heading; automatic pan or tasking is not inferred.", "Unlisted channel, loss and delay fields retain editable generic simulator defaults."]
+}

@@ -1,0 +1,162 @@
+{
+  "format_version": 1,
+  "standard_version": "BSI_Flex_335_v2.0",
+  "path_base": "proto/",
+  "source": {
+    "repository_url": "https://github.com/dstl/SAPIENT-Proto-Files",
+    "provenance": "Local documentary copy; all 17 schema files independently verified byte-for-byte against the official repository at the commit identified below.",
+    "upstream_commit": "244a741c13bcee628f84944aef91e4a66854bd7d",
+    "upstream_commit_url": "https://github.com/dstl/SAPIENT-Proto-Files/commit/244a741c13bcee628f84944aef91e4a66854bd7d",
+    "upstream_tree": "5c12d7441d1f90360d696674e65caf29adf1ea63",
+    "verification": {
+      "checked_at_utc": "2026-11-01T13:32:18Z",
+      "method": "Official GitHub API commit and recursive tree; file content retrieved as base64 at the exact commit; byte equality, SHA256, size and Git blob SHA1 verified without text normalization.",
+      "verified_file_count": 17,
+      "commit_api_url": "https://api.github.com/repos/dstl/SAPIENT-Proto-Files/commits/244a741c13bcee628f84944aef91e4a66854bd7d",
+      "tree_api_url": "https://api.github.com/repos/dstl/SAPIENT-Proto-Files/git/trees/5c12d7441d1f90360d696674e65caf29adf1ea63?recursive=1"
+    }
+  },
+  "attribution": {
+    "schema_headers": "Dstl (c) Crown Copyright 2024",
+    "licence_path": "sapient_msg/LICENCE.txt",
+    "licence_notice": "Crown owned Copyright 2023; Apache License, Version 2.0 except where noted otherwise"
+  },
+  "files": [
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/alert.proto",
+      "bytes": 2736,
+      "sha256": "d9c4392c9e63f68bba776755057527786f889b4022c97252cf14a26eacd7d3ff",
+      "upstream_path": "bsi_flex_335_v2_0/alert.proto",
+      "upstream_git_blob_sha1": "defd328bf13b55396ed3e7bb453ce6fcc0810fa3",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/alert.proto"
+    },
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/alert_ack.proto",
+      "bytes": 1353,
+      "sha256": "2feaec808296dc90a1f64d333bca6bc750edb48da1f198f65d9ac5711c5307c1",
+      "upstream_path": "bsi_flex_335_v2_0/alert_ack.proto",
+      "upstream_git_blob_sha1": "9d215955bf147c9a9021fb103e8c763c07ffa35a",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/alert_ack.proto"
+    },
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/associated_detection.proto",
+      "bytes": 1244,
+      "sha256": "35615503d11d5e8a42073531ff8bfd8b8c4f2eb92af125f53bc9a8106fdf3244",
+      "upstream_path": "bsi_flex_335_v2_0/associated_detection.proto",
+      "upstream_git_blob_sha1": "6374235c06715543532c5afdc2412a34700b3d1b",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/associated_detection.proto"
+    },
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/associated_file.proto",
+      "bytes": 696,
+      "sha256": "128bb94aed8c8b47594c89d672f8c26cf8e658567428e0b15e26e1892eeebbf8",
+      "upstream_path": "bsi_flex_335_v2_0/associated_file.proto",
+      "upstream_git_blob_sha1": "7615407f62e55e7fb53f149d91572a8a9e7c785b",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/associated_file.proto"
+    },
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/detection_report.proto",
+      "bytes": 6680,
+      "sha256": "d597b0bac12080f004ec43c481c817a3ecf0df820cc4908451eb5a34573b04b6",
+      "upstream_path": "bsi_flex_335_v2_0/detection_report.proto",
+      "upstream_git_blob_sha1": "5cb4a39d1fb697720793268397ca6b350610f9fe",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/detection_report.proto"
+    },
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/error.proto",
+      "bytes": 991,
+      "sha256": "977dbe0d6434712d5ede2c5c65d7c3b80b008f94a8330d2bc1ede56b8cc2db23",
+      "upstream_path": "bsi_flex_335_v2_0/error.proto",
+      "upstream_git_blob_sha1": "c5b6b0badff135da09e07621b033cd5d7f3c9a92",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/error.proto"
+    },
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/follow.proto",
+      "bytes": 631,
+      "sha256": "cdcf2ec4265ad63349c2ee96e704f7113ff398f958520f3b1c75153b39873dbc",
+      "upstream_path": "bsi_flex_335_v2_0/follow.proto",
+      "upstream_git_blob_sha1": "ccf5dd583999dec208102f12fd4540309ad9bd97",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/follow.proto"
+    },
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/location.proto",
+      "bytes": 2232,
+      "sha256": "3a7d3c000349176cf5fdbe5b5ab0dd8e1cef061815b32c43621478e39daadcca",
+      "upstream_path": "bsi_flex_335_v2_0/location.proto",
+      "upstream_git_blob_sha1": "115dc84e82ec23bd4454855ba7cdefced05ac9ea",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/location.proto"
+    },
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/range_bearing.proto",
+      "bytes": 3631,
+      "sha256": "9230fe7943f2b8b28daee40ec2f4357467f256b26496d44bfc3cab8e8f646ab3",
+      "upstream_path": "bsi_flex_335_v2_0/range_bearing.proto",
+      "upstream_git_blob_sha1": "dfbf99891d118591890c3099b1beebbdfe92e060",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/range_bearing.proto"
+    },
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/registration.proto",
+      "bytes": 23603,
+      "sha256": "84ad97823aa1ed8f3dbaf18adfea3d4a01e68b26e62619baa6bea5f52c699c5a",
+      "upstream_path": "bsi_flex_335_v2_0/registration.proto",
+      "upstream_git_blob_sha1": "2b7221a9304702893f8f11ab5ce5dedefd45b945",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/registration.proto"
+    },
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/registration_ack.proto",
+      "bytes": 1059,
+      "sha256": "fbb4b4e7f09e7bf68369e4b9664cb5dd59245991310f2637608692a17fcf1a35",
+      "upstream_path": "bsi_flex_335_v2_0/registration_ack.proto",
+      "upstream_git_blob_sha1": "7b5c199c9c4760517dec175e2d5d216983545ccc",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/registration_ack.proto"
+    },
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/sapient_message.proto",
+      "bytes": 2273,
+      "sha256": "e11ea1d3fe3fbccb13aafb53bca2187fc2e2e66418578a91cfdb42f89a055426",
+      "upstream_path": "bsi_flex_335_v2_0/sapient_message.proto",
+      "upstream_git_blob_sha1": "7f7f3b003332e54b3fd54a24b1b5b7760b564f86",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/sapient_message.proto"
+    },
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/status_report.proto",
+      "bytes": 5961,
+      "sha256": "a2675a6d0c0026912e2cb750fd93de0bdaa2c59d32cd424cacb694fc7c83db23",
+      "upstream_path": "bsi_flex_335_v2_0/status_report.proto",
+      "upstream_git_blob_sha1": "81fbb19ba41d17af27cc2023092942d740d2252a",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/status_report.proto"
+    },
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/task.proto",
+      "bytes": 6475,
+      "sha256": "956076d43ac06f79df711fa0c5a695f1c10102389eb4c25726936f30df8161a2",
+      "upstream_path": "bsi_flex_335_v2_0/task.proto",
+      "upstream_git_blob_sha1": "b48579d56975c969813468eb2c2ad0946e0e1991",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/task.proto"
+    },
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/task_ack.proto",
+      "bytes": 1556,
+      "sha256": "78b94c1c75e227f50b5bf4afde729b8bc2666cac3f675b13cb9b6084d2c3e3b7",
+      "upstream_path": "bsi_flex_335_v2_0/task_ack.proto",
+      "upstream_git_blob_sha1": "4277086ff654edb691417bc7dc478eb9201a2279",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/task_ack.proto"
+    },
+    {
+      "path": "sapient_msg/bsi_flex_335_v2_0/velocity.proto",
+      "bytes": 2068,
+      "sha256": "ac74090ecf1d7bcb68376ca5780e7b096fbdd524c8055837ace26502f4f14dad",
+      "upstream_path": "bsi_flex_335_v2_0/velocity.proto",
+      "upstream_git_blob_sha1": "ab41970edbc31017eb78811bdf2b95eb1ba2dd0c",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/bsi_flex_335_v2_0/velocity.proto"
+    },
+    {
+      "path": "sapient_msg/proto_options.proto",
+      "bytes": 1494,
+      "sha256": "9e9870d6b8f497969ee6283d4664c47a68ce036c83b3355422c312fc721f2268",
+      "upstream_path": "proto_options.proto",
+      "upstream_git_blob_sha1": "1f7bbbe95b5eeaca46c155ba4d7aecea3bbb9b7b",
+      "upstream_raw_url": "https://raw.githubusercontent.com/dstl/SAPIENT-Proto-Files/244a741c13bcee628f84944aef91e4a66854bd7d/proto_options.proto"
+    }
+  ]
+}

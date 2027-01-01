@@ -1,0 +1,32 @@
+{
+  "name": "AIS rápido · recepción tardía",
+  "duration": 26.0,
+  "fusion_period": 1.0,
+  "truth_step": 0.1,
+  "seed": 3612,
+  "vessels": [
+    {
+      "truth_id": "ais-deadline-vessel",
+      "display_name": "Embarcación AIS clase A",
+      "identity": "224000040",
+      "ais_class": "A",
+      "birth_time": 5.1,
+      "initial_state": [1000.0, 12.86111111111111, 500.0, 0.0]
+    }
+  ],
+  "sensors": [
+    {
+      "kind": "ais",
+      "name": "Receptor AIS costero",
+      "period": 2.0,
+      "position_std_m": 2.0,
+      "delay_windows": [
+        {"start": 5.1, "end": 5.1, "delay": 0.087},
+        {"start": 7.1, "end": 7.1, "delay": 0.241},
+        {"start": 9.1, "end": 9.1, "delay": 0.149},
+        {"start": 15.1, "end": 15.1, "delay": 0.001}
+      ],
+      "blackout_windows": [[11.1, 11.1], [13.1, 13.1]]
+    }
+  ]
+}

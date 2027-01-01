@@ -1,0 +1,47 @@
+# Versions recorded for Python 3.14.5 x64 on Windows, including transitive
+# dependencies and optional packages present in the verified environment.
+# Use as constraints: pip install -r requirements-dev.txt -c constraints-windows.txt
+altgraph==0.17.5
+colorama==0.4.6
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.68.0
+grpcio==1.85.1
+grpcio-tools==1.85.1
+iniconfig==2.3.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+narwhals==2.28.0
+numpy==2.5.4
+ordered-set==4.1.0
+packaging==26.3
+pefile==2024.8.26
+pillow==13.0.0
+plotly==7.1.0
+pluggy==1.7.0
+protobuf==7.36.2
+Pygments==2.21.0
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.9
+pymap3d==3.2.0
+pyparsing==3.3.3
+pyqtgraph==0.14.0
+PySide6==6.12.0
+PySide6_Addons==6.12.0
+PySide6_Essentials==6.12.0
+PySide6_Pdf==6.12.0.140
+PySide6_WebEngine==6.12.0.140
+pytest==9.2.0
+pytest-qt==4.5.0
+python-dateutil==3.0.0
+pywin32-ctypes==0.2.3
+rtree==1.4.1
+ruamel.yaml==0.19.1
+scipy==1.18.1
+setuptools==84.2.1
+shiboken6==6.12.0
+six==1.17.0
+stonesoup==1.9.1
+typing_extensions==4.16.0
+tzdata==2026.6
+utm==0.9.0

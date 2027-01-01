@@ -1,0 +1,26 @@
+{
+  "format": "public-recording-labels-v1",
+  "scenarios": {
+    "9ae1438bef7f604c338e98ffe0f50bd9394374f6270ea6fe9fc14bd0d755f2f7": {
+      "source": "cartagena_evaluacion_compacta.json",
+      "source_sha256": "a0d266aec6e19a22572011162a911c699be5563b4271f8a377f499c46723107e",
+      "labels": {
+        "service": "Lancha de servicio",
+        "crossing": "Pesquero de través",
+        "tender": "Auxiliar en convoy",
+        "recreation": "Embarcación de recreo sin AIS"
+      }
+    },
+    "6fb40a05dd17da8defeaac543379f8e4c4d322c1cbc2978c60799fc981ba0b20": {
+      "source": "cartagena_evaluacion_definitiva.json",
+      "source_sha256": "ab87a72527d7e4bba8e09145e17208bfd03cd8f63f6ed5082d1668a00549967e",
+      "labels": {
+        "service": "Lancha de servicio",
+        "crossing": "Pesquero de través",
+        "tender": "Auxiliar en convoy",
+        "anchored": "Mercante fondeado",
+        "recreation": "Embarcación de recreo sin AIS"
+      }
+    }
+  }
+}

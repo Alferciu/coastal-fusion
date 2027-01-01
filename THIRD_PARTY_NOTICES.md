@@ -1,0 +1,17 @@
+# Coastal Fusion · Materiales de terceros / Third-party material
+
+La [licencia del proyecto](LICENSE.es.md) cubre exclusivamente aportaciones propias protegidas. Cada dependencia conserva sus condiciones de instalación, uso y redistribución. Al compartir un mapa, figura o captura conserva los créditos de las capas utilizadas y cumple sus condiciones.
+
+The [project license](LICENSE) covers protected original contributions only. Third-party terms remain independent. Check the [attribution and provenance guide](docs/ATTRIBUTIONS.md) before sharing materials. A license to use a component may carry separate requirements for redistribution.
+
+| Material | Alcance / Scope | Términos y procedencia / Terms and provenance |
+|---|---|---|
+| SAPIENT | Esquemas y módulos generados / schemas and generated modules | Dstl, Crown copyright. [Notice](proto/sapient_msg/LICENCE.txt), [Apache 2.0](proto/sapient_msg/LICENSE-APACHE-2.0.txt), [manifest](proto/schema_manifest.json). BSI retains rights in its standard. Protocol Buffers runtime terms are separate. |
+| Cartografía / Maps | Atlas, vistas y capas independientes / atlas, views and separate layers | [Créditos](assets/maps/NOTICE.txt) · [IGN/SCNE and DGT Portugal](assets/maps/IBERIA_SOURCES.json) · [Natural Earth](assets/maps/SOURCE.json) · [OpenStreetMap contributors](assets/maps/OSM_LISBON_SOURCE.json) · [ODbL](assets/maps/ODbL-1.0.txt). |
+| Entorno Python / Python environment | Instalación desde fuentes / installed from source requirements | [Dependencies](requirements.txt) · [reference versions](constraints-windows.txt) · [notices](docs/ATTRIBUTIONS.md). Keep upstream notices for packages you convey. |
+| Qt 6.12.0, PySide6, Shiboken6 | Interfaz / desktop UI | [LGPLv3](assets/third_party/qt/LGPL-3.0-only.txt), [GPLv3](assets/third_party/qt/GPL-3.0-only.txt), [credits](assets/third_party/qt/COMPONENT-NOTICES-6.12.0.txt), [libraries and sources](assets/third_party/THIRD_PARTY_NOTICES.txt). |
+| Empaquetado local para Windows x64 / Local Windows x64 builds | Bibliotecas incluidas, fuentes tipográficas y ejecutables / bundled libraries, fonts and executables | Keep the notices supplied with the exact build, including `_internal/third_party_licenses/`, package metadata and the accompanying license documents. Microsoft runtime terms apply to Microsoft files. |
+
+**Qt y sus bindings.** Las bibliotecas cubiertas por LGPL pueden modificarse y reemplazarse por versiones modificadas compatibles. Se permite volver a enlazar y depurar esos cambios mediante ingeniería inversa. Para una distribución binaria, conserva las licencias y proporciona acceso efectivo a las fuentes correspondientes, incluidos los cambios y medios de construcción exigibles. [Qt](https://download.qt.io/archive/qt/6.12/6.12.0/submodules/) · [Qt for Python](https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.0-src/).
+
+**Redistribution.** Users may modify, replace and relink the LGPL libraries and reverse engineer the combination for debugging such changes. Preserve the required notices and access to corresponding source. For binary distributions, verify the corresponding source archives and hashes. The license for original material alone does not grant permission to redistribute third-party files. Project artwork, simulation material and the separate academic dissertation are described in [NOTICE](NOTICE) and the [attribution guide](docs/ATTRIBUTIONS.md).

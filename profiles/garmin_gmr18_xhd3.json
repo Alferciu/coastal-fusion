@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "garmin-gmr18-xhd3",
+  "manufacturer": "Garmin",
+  "model": "GMR 18 xHD3",
+  "kind": "radar",
+  "sources": [{"title": "GMR HD3/xHD3 Installation Instructions — Specifications", "url": "https://www8.garmin.com/manuals/webhelp/GUID-0436BE40-091E-49FE-9005-E50CFCABE751/EN-US/GUID-0FC1A76D-F8C8-4CD8-9A4F-80D3666CE625.html", "accessed": "2026-11-02", "revision": "Online manufacturer manual; revision not stated on the specifications page"}],
+  "specifications": {"maximum_range_nm": 48, "minimum_range_m": 20, "maximum_rotation_rpm": 60, "horizontal_beam_width_deg": 5.2, "vertical_beam_width_deg": 25},
+  "verified_parameters": {
+    "max_range_m": {"value": 88896, "source": 0, "meaning": "48 nautical miles converted to metres; maximum equipment range, not a detection guarantee."}
+  },
+  "simulation_assumptions": {
+    "period": {"value": 1, "reason": "One processed report per revolution at the published maximum 60 rpm; the equipment does not specify this product cadence."},
+    "fov_deg": {"value": 360, "reason": "Ideal full-azimuth rotating coverage; masks, clutter and physical propagation are not modelled."},
+    "bearing_std_deg": {"value": 0.3, "reason": "Configurable simulated angular uncertainty; beam width is not measurement standard deviation."},
+    "range_std_m": {"value": 10, "reason": "Configurable simulated range uncertainty, not a manufacturer accuracy claim."}
+  },
+  "limitations": ["Minimum range and beam width are documented but not enforced by the current processed-observation model.", "No echo, clutter, sea state, radar cross-section or equipment-native tracking model.", "Unlisted channel, loss and delay fields retain editable generic simulator defaults."]
+}

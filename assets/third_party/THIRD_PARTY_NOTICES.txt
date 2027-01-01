@@ -1,0 +1,77 @@
+Coastal Fusion — third-party notices
+====================================
+
+Qt and Qt for Python 6.12.0
+---------------------------
+
+This application uses Qt, PySide6 and Shiboken6 under the GNU Lesser
+General Public License, version 3. Copyright The Qt Company Ltd. and
+contributors. The LGPL permits modifying these libraries and reverse
+engineering the application to debug those modifications. These rights
+apply to the libraries independently of the application code.
+
+The complete LGPLv3 and GPLv3 texts and upstream component notices are
+in _internal/third_party_licenses/qt/.
+
+Corresponding source for Qt 6.12.0 (Qt Base, Qt Declarative, Qt Image
+Formats and Qt SVG) is available without charge from the upstream
+versioned archives:
+https://download.qt.io/archive/qt/6.12/6.12.0/submodules/
+https://download.qt.io/archive/qt/6.12/6.12.0/single/qt-everywhere-src-6.12.0.tar.xz
+
+Corresponding PySide6 and Shiboken6 sources and build scripts:
+https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.0-src/pyside-setup-everywhere-src-6.12.0.tar.xz
+
+The included component notices identify the source archive hashes.
+Upstream Windows build instructions:
+https://doc.qt.io/qt-6.12/windows-building.html
+https://doc.qt.io/qtforpython-6/building_from_source/index.html
+
+To use a modified, interface-compatible library, close the application,
+make a separate copy of the package and replace the matching DLLs,
+Python extension modules or plugins at their original relative paths
+under _internal/PySide6/ and _internal/shiboken6/. Use Windows x64 and
+the same Qt and Python interfaces. If the package contains
+_internal/qt_python_bindings/, replace pure-Python bindings in that
+directory, retaining the folder structure. Otherwise those bindings
+are distributed directly in the matching _internal package directories.
+Then launch CoastalFusion.exe in the copy.
+
+SAPIENT Protobuf
+----------------
+
+SAPIENT schemas and bindings generated from them retain their Dstl Crown
+copyright notices. The schema source and upstream terms are available at
+https://github.com/dstl/SAPIENT-Proto-Files . The schemas are distributed
+under Apache License 2.0, except as noted upstream. The upstream notice
+and complete Apache License are in _internal/third_party_licenses/sapient/.
+The license applies to the SAPIENT files independently of the application.
+
+CPython, OpenSSL and Microsoft runtime files
+------------------------------------------
+
+CPython 3.14.5 is included under its own terms. The license and downstream
+conditions for its Windows binaries are in
+_internal/third_party_licenses/cpython/LICENSE.txt .
+
+OpenSSL 3.0.20, included in the CPython Windows distribution, is licensed
+under Apache License 2.0. Copyright (c) 1998-2026 The OpenSSL Project.
+Copyright (c) 1995-1998 Eric A. Young, Tim J. Hudson. The license is in
+_internal/third_party_licenses/openssl/LICENSE.txt .
+https://github.com/openssl/openssl/tree/openssl-3.0.20
+
+Microsoft Visual C++ runtime files are Microsoft Distributable Code.
+They retain Microsoft's copyright and terms. Use them on Microsoft
+platforms, preserve their notices and observe the applicable Microsoft
+terms, including the requirements for any further distribution.
+https://visualstudio.microsoft.com/license-terms/vs2022-cruntime/
+https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files
+
+Other libraries and map data
+----------------------------
+
+Notices for the remaining included third-party Python dependencies are
+under _internal/third_party_licenses/ . The cartographic source credits,
+licences and notices are under _internal/assets/maps/NOTICE.txt and
+_internal/assets/maps/IBERIA_SOURCES.json . The OpenStreetMap supplement
+has a separate ODbL license and attribution in that directory.

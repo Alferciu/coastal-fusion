@@ -1,0 +1,73 @@
+{
+  "format": "coastal-fusion-packaging-v2",
+  "root_notice": "assets/third_party/THIRD_PARTY_NOTICES.txt",
+  "excluded_binary_names": [
+    "qpdf.dll",
+    "qt6pdf.dll",
+    "qtvirtualkeyboardplugin.dll",
+    "qt6virtualkeyboard.dll"
+  ],
+  "release_overlay_targets": [
+    "assets/maps/IBERIA_SOURCES.json",
+    "assets/maps/NOTICE.txt",
+    "third_party_licenses/sapient/LICENSE-APACHE-2.0.txt",
+    "third_party_licenses/qt/GPL-3.0-only.txt",
+    "third_party_licenses/qt/LGPL-3.0-only.txt",
+    "third_party_licenses/qt/COMPONENT-NOTICES-6.12.0.txt",
+    "third_party_licenses/openssl/LICENSE.txt"
+  ],
+  "workspace_resources": [],
+  "internal_files": [
+    {"source": "assets/app.ico", "target": "assets/app.ico"},
+    {"source": "assets/recording_labels.json", "target": "assets/recording_labels.json"},
+    {"source": "assets/maps/iberia.sqlite", "target": "assets/maps/iberia.sqlite"},
+    {"source": "assets/maps/lisbon_structures.geojson.gz", "target": "assets/maps/lisbon_structures.geojson.gz"},
+    {"source": "profiles/flir_m232.json", "target": "profiles/flir_m232.json"},
+    {"source": "profiles/garmin_gmr18_xhd3.json", "target": "profiles/garmin_gmr18_xhd3.json"},
+    {"source": "scenarios/Examples/cartagena_demonstration.json", "target": "scenarios/Examples/cartagena_demonstration.json"},
+    {"source": "scenarios/Examples/cartagena_evaluacion_integral.json", "target": "scenarios/Examples/cartagena_evaluacion_integral.json"},
+    {"source": "scenarios/Examples/cartagena_retardos_experimentales.json", "target": "scenarios/Examples/cartagena_retardos_experimentales.json"},
+    {"source": "scenarios/Examples/fast_target_demonstration.json", "target": "scenarios/Examples/fast_target_demonstration.json"},
+    {
+      "source": "assets/maps/IBERIA_SOURCES.json",
+      "target": "assets/maps/IBERIA_SOURCES.json"
+    },
+    {
+      "source": "assets/maps/OSM_LISBON_SOURCE.json",
+      "target": "assets/maps/OSM_LISBON_SOURCE.json"
+    },
+    {
+      "source": "assets/maps/NOTICE.txt",
+      "target": "assets/maps/NOTICE.txt"
+    },
+    {
+      "source": "assets/maps/ODbL-1.0.txt",
+      "target": "assets/maps/ODbL-1.0.txt"
+    },
+    {
+      "source": "proto/sapient_msg/LICENCE.txt",
+      "target": "third_party_licenses/sapient/LICENCE.txt"
+    },
+    {
+      "source": "proto/sapient_msg/LICENSE-APACHE-2.0.txt",
+      "target": "third_party_licenses/sapient/LICENSE-APACHE-2.0.txt"
+    },
+    {
+      "source": "assets/third_party/qt/GPL-3.0-only.txt",
+      "target": "third_party_licenses/qt/GPL-3.0-only.txt"
+    },
+    {
+      "source": "assets/third_party/qt/LGPL-3.0-only.txt",
+      "target": "third_party_licenses/qt/LGPL-3.0-only.txt"
+    },
+    {
+      "source": "assets/third_party/qt/COMPONENT-NOTICES-6.12.0.txt",
+      "target": "third_party_licenses/qt/COMPONENT-NOTICES-6.12.0.txt"
+    },
+    {
+      "source": "assets/third_party/openssl/LICENSE.txt",
+      "target": "third_party_licenses/openssl/LICENSE.txt"
+    }
+  ],
+  "protected_distributions": []
+}

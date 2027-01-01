@@ -1,0 +1,1 @@
+"""Coastal Fusion desktop tests."""

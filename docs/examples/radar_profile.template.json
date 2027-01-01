@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "plantilla-radar",
+  "manufacturer": "Ejemplo",
+  "model": "Radar configurable",
+  "kind": "radar",
+  "sources": [
+    {
+      "title": "Garmin GMR HD3/xHD3 Installation Instructions — Specifications",
+      "url": "https://www8.garmin.com/manuals/webhelp/GUID-0436BE40-091E-49FE-9005-E50CFCABE751/EN-US/GUID-0FC1A76D-F8C8-4CD8-9A4F-80D3666CE625.html",
+      "accessed": "2026-11-02",
+      "revision": "Manufacturer specifications page"
+    }
+  ],
+  "verified_parameters": {
+    "max_range_m": {
+      "value": 88896,
+      "source": 0,
+      "meaning": "Documented maximum range of 48 nautical miles, converted to metres."
+    }
+  },
+  "simulation_assumptions": {
+    "period": {
+      "value": 5,
+      "reason": "Processed report interval chosen for this example."
+    },
+    "fov_deg": {
+      "value": 360,
+      "reason": "Full angular coverage in the simulated scenario."
+    },
+    "bearing_std_deg": {
+      "value": 0.3,
+      "reason": "Standard deviation of the simulated angular error, in degrees."
+    },
+    "range_std_m": {
+      "value": 12,
+      "reason": "Standard deviation of the simulated range error, in metres."
+    }
+  },
+  "specifications": {
+    "maximum_range_nm": 48
+  },
+  "limitations": [
+    "The report interval and uncertainties are assumptions for this example.",
+    "The range limits the simulation. Detection depends on the model conditions."
+  ]
+}

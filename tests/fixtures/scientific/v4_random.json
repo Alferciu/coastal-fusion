@@ -1,0 +1,327 @@
+{
+  "name": "V4 random harbour water · seed 42",
+  "duration": 600.0,
+  "fusion_period": 5.0,
+  "fusion_start": 0.0,
+  "truth_step": 1.0,
+  "seed": 42,
+  "epoch": "2026-01-01T00:00:00+00:00",
+  "origin_latitude": 36.5,
+  "origin_longitude": -6.25,
+  "origin_height": 0.0,
+  "vessels": [
+    {
+      "truth_id": "ee113df7-4503-59c5-bdf4-c599bfeca51f",
+      "initial_state": [
+        557.7071938315348,
+        0,
+        -4399.956979109333,
+        0
+      ],
+      "identity": "224000001",
+      "classification": "Small boat",
+      "process_noise": 0.0,
+      "manoeuvres": [],
+      "waypoints": [
+        {
+          "east": -899.8827265235229,
+          "north": -3607.157047404709,
+          "speed": 3.398648188583717
+        },
+        {
+          "east": 945.8848566560496,
+          "north": -1793.202050308355,
+          "speed": 3.398648188583717
+        },
+        {
+          "east": 1568.7182708193818,
+          "north": -4152.244669482336,
+          "speed": 3.398648188583717
+        },
+        {
+          "east": 557.7071938315348,
+          "north": -4399.956979109333,
+          "speed": 3.398648188583717
+        }
+      ],
+      "route_end": "repeat"
+    },
+    {
+      "truth_id": "11cb2792-77d5-5e4c-aa42-f24c054a86f2",
+      "initial_state": [
+        -1125.4481007855866,
+        0,
+        -2478.57884758655,
+        0
+      ],
+      "identity": "224000002",
+      "classification": "Small boat",
+      "process_noise": 0.0,
+      "manoeuvres": [],
+      "waypoints": [
+        {
+          "east": -1893.8561212645454,
+          "north": -3704.6493972534063,
+          "speed": 5.14243705505022
+        },
+        {
+          "east": 599.5377511180927,
+          "north": -2320.2340775871335,
+          "speed": 5.14243705505022
+        },
+        {
+          "east": -1118.2375118372133,
+          "north": -2142.937264496365,
+          "speed": 5.14243705505022
+        },
+        {
+          "east": -1125.4481007855866,
+          "north": -2478.57884758655,
+          "speed": 5.14243705505022
+        }
+      ],
+      "ais_class": "A",
+      "route_end": "repeat"
+    },
+    {
+      "truth_id": "11119fbc-ce24-5f59-a31c-350636d967ff",
+      "initial_state": [
+        792.5575799529074,
+        0,
+        -3138.9979339280326,
+        0
+      ],
+      "identity": "224000003",
+      "classification": "Small boat",
+      "process_noise": 0.0,
+      "manoeuvres": [],
+      "waypoints": [
+        {
+          "east": -1378.0820007528737,
+          "north": -671.147711172875,
+          "speed": 4.21676714115101
+        },
+        {
+          "east": -653.621819549493,
+          "north": -4129.016626479408,
+          "speed": 4.21676714115101
+        },
+        {
+          "east": -1613.134492666144,
+          "north": -1110.022534610161,
+          "speed": 4.21676714115101
+        },
+        {
+          "east": 792.5575799529074,
+          "north": -3138.9979339280326,
+          "speed": 4.21676714115101
+        }
+      ],
+      "ais_class": "B_CS",
+      "route_end": "repeat"
+    },
+    {
+      "truth_id": "03ed8d28-0314-55f5-8a6b-1928547d87d4",
+      "initial_state": [
+        144.91236581880275,
+        0,
+        -607.5369440825175,
+        0
+      ],
+      "identity": "224000004",
+      "classification": "Small boat",
+      "process_noise": 0.0,
+      "manoeuvres": [],
+      "waypoints": [
+        {
+          "east": -485.8624911665861,
+          "north": -2291.837474907092,
+          "speed": 4.670573262967156
+        },
+        {
+          "east": 1317.6186570119794,
+          "north": -2025.9209905430157,
+          "speed": 4.670573262967156
+        },
+        {
+          "east": 1446.8276012431088,
+          "north": -2190.591418972952,
+          "speed": 4.670573262967156
+        },
+        {
+          "east": 144.91236581880275,
+          "north": -607.5369440825175,
+          "speed": 4.670573262967156
+        }
+      ],
+      "ais_class": "A",
+      "route_end": "repeat"
+    },
+    {
+      "truth_id": "5bad1914-4396-510f-92b7-31d2f82f039c",
+      "initial_state": [
+        1092.2733631547676,
+        0,
+        -559.1139173569691,
+        0
+      ],
+      "identity": "224000005",
+      "classification": "Large ship",
+      "process_noise": 0.0,
+      "manoeuvres": [],
+      "waypoints": [
+        {
+          "east": 1421.2708840605878,
+          "north": -1034.0653329789216,
+          "speed": 3.0987181510238466
+        },
+        {
+          "east": -479.4950998433353,
+          "north": -2686.358790526258,
+          "speed": 3.0987181510238466
+        },
+        {
+          "east": 1336.4417065630014,
+          "north": -3849.3836113756606,
+          "speed": 3.0987181510238466
+        },
+        {
+          "east": 1092.2733631547676,
+          "north": -559.1139173569691,
+          "speed": 3.0987181510238466
+        }
+      ],
+      "route_end": "repeat"
+    },
+    {
+      "truth_id": "8e387318-e081-5030-9f90-2313d3c021f5",
+      "initial_state": [
+        436.524022667953,
+        0,
+        -3815.4454072076123,
+        0
+      ],
+      "identity": "224000006",
+      "classification": "Small boat",
+      "process_noise": 0.0,
+      "manoeuvres": [],
+      "waypoints": [
+        {
+          "east": 916.5071918013969,
+          "north": -3846.3900249522867,
+          "speed": 4.580764129454436
+        },
+        {
+          "east": -482.1782329694088,
+          "north": -541.9065974536188,
+          "speed": 4.580764129454436
+        },
+        {
+          "east": 559.9990394163715,
+          "north": -2272.201024901415,
+          "speed": 4.580764129454436
+        },
+        {
+          "east": 436.524022667953,
+          "north": -3815.4454072076123,
+          "speed": 4.580764129454436
+        }
+      ],
+      "ais_class": "A",
+      "route_end": "repeat"
+    }
+  ],
+  "sensors": [
+    {
+      "kind": "radar",
+      "name": "RADAR 1",
+      "enabled": true,
+      "node_id": "a039dcd3-9843-5eff-adfb-cec6656137b5",
+      "east": 1287.2103760272335,
+      "north": 4322.018320308485,
+      "heading_deg": 0.0,
+      "period": 5.0,
+      "offset": 0.0,
+      "max_range_m": 18000.0,
+      "fov_deg": 360,
+      "bearing_std_deg": 0.3,
+      "range_std_m": 10.0,
+      "position_std_m": 8.0,
+      "loss_probability": 0.0,
+      "channel_loss_probability": 0.0,
+      "send_delay": 0.0,
+      "delay": 0.0,
+      "delay_jitter": 0.0,
+      "blackout_windows": [],
+      "delay_windows": [],
+      "classification_accuracy": 0.9,
+      "classification_confidence": 0.9
+    },
+    {
+      "kind": "ais",
+      "name": "AIS 1",
+      "enabled": true,
+      "node_id": "53e0de68-0beb-5d1b-a6d8-db1084097183",
+      "east": -395.34085191068425,
+      "north": 4026.475442084619,
+      "heading_deg": 0.0,
+      "period": 6.0,
+      "offset": 0.0,
+      "max_range_m": 18000.0,
+      "fov_deg": 360,
+      "bearing_std_deg": 0.3,
+      "range_std_m": 10.0,
+      "position_std_m": 8.0,
+      "loss_probability": 0.0,
+      "channel_loss_probability": 0.0,
+      "send_delay": 0.0,
+      "delay": 0.0,
+      "delay_jitter": 0.0,
+      "blackout_windows": [],
+      "delay_windows": [],
+      "classification_accuracy": 0.9,
+      "classification_confidence": 0.9
+    },
+    {
+      "kind": "eoir",
+      "name": "EOIR 1",
+      "enabled": true,
+      "node_id": "ae9b30ad-dcbe-5fe2-b9d4-c343cc675f21",
+      "east": 1652.54449674218,
+      "north": 4226.8720205914005,
+      "heading_deg": 0.0,
+      "period": 4.0,
+      "offset": 0.0,
+      "max_range_m": 18000.0,
+      "fov_deg": 360,
+      "bearing_std_deg": 0.3,
+      "range_std_m": 10.0,
+      "position_std_m": 8.0,
+      "loss_probability": 0.0,
+      "channel_loss_probability": 0.0,
+      "send_delay": 0.0,
+      "delay": 0.0,
+      "delay_jitter": 0.0,
+      "blackout_windows": [],
+      "delay_windows": [],
+      "classification_accuracy": 0.9,
+      "classification_confidence": 0.9
+    }
+  ],
+  "tracking": {
+    "process_noise": 0.08,
+    "gate": 5.0,
+    "confirmation_hits": 3,
+    "timeout": 25.0,
+    "initial_velocity_std": 8.0,
+    "eoir_gate": 3.0
+  },
+  "metrics": {
+    "p": 2.0,
+    "cutoff": 100.0
+  },
+  "map_settings": {
+    "kind": "iberia"
+  },
+  "interactive": true
+}

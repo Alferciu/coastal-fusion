@@ -1,0 +1,119 @@
+{
+  "name": "06 Report losses",
+  "duration": 120.0,
+  "fusion_period": 5.0,
+  "fusion_start": 0.0,
+  "truth_step": 1.0,
+  "seed": 42,
+  "epoch": "2026-01-01T00:00:00+00:00",
+  "origin_latitude": 36.5,
+  "origin_longitude": -6.25,
+  "origin_height": 0.0,
+  "vessels": [
+    {
+      "truth_id": "vessel-1",
+      "initial_state": [
+        1000.0,
+        2.0,
+        500.0,
+        1.0
+      ],
+      "identity": "224000001",
+      "classification": "Small boat",
+      "process_noise": 0.0,
+      "manoeuvres": []
+    }
+  ],
+  "sensors": [
+    {
+      "kind": "radar",
+      "name": "Coastal radar",
+      "enabled": true,
+      "node_id": "14f07ed8-e1c7-525d-a17e-96134ffa9903",
+      "east": 0.0,
+      "north": 0.0,
+      "heading_deg": 0.0,
+      "period": 5.0,
+      "offset": 0.0,
+      "max_range_m": 10000.0,
+      "fov_deg": 360.0,
+      "bearing_std_deg": 0.3,
+      "range_std_m": 10.0,
+      "position_std_m": 8.0,
+      "loss_probability": 0.25,
+      "channel_loss_probability": 0.1,
+      "send_delay": 0.0,
+      "delay": 0.0,
+      "delay_jitter": 0.0,
+      "blackout_windows": [],
+      "delay_windows": [],
+      "classification_accuracy": 0.9,
+      "classification_confidence": 0.9
+    },
+    {
+      "kind": "ais",
+      "name": "AIS receiver",
+      "enabled": true,
+      "node_id": "886fd8a8-1689-5e57-ae9e-bcfa13fb0723",
+      "east": 0.0,
+      "north": 0.0,
+      "heading_deg": 0.0,
+      "period": 8.0,
+      "offset": 1.0,
+      "max_range_m": 10000.0,
+      "fov_deg": 360.0,
+      "bearing_std_deg": 0.3,
+      "range_std_m": 10.0,
+      "position_std_m": 8.0,
+      "loss_probability": 0.25,
+      "channel_loss_probability": 0.1,
+      "send_delay": 0.0,
+      "delay": 0.0,
+      "delay_jitter": 0.0,
+      "blackout_windows": [],
+      "delay_windows": [],
+      "classification_accuracy": 0.9,
+      "classification_confidence": 0.9
+    },
+    {
+      "kind": "eoir",
+      "name": "EO/IR station",
+      "enabled": true,
+      "node_id": "b793410d-c7ae-54d5-93af-47f8998c70af",
+      "east": -300.0,
+      "north": 100.0,
+      "heading_deg": 0.0,
+      "period": 4.0,
+      "offset": 2.0,
+      "max_range_m": 10000.0,
+      "fov_deg": 360.0,
+      "bearing_std_deg": 0.4,
+      "range_std_m": 10.0,
+      "position_std_m": 8.0,
+      "loss_probability": 0.25,
+      "channel_loss_probability": 0.1,
+      "send_delay": 0.0,
+      "delay": 0.0,
+      "delay_jitter": 0.0,
+      "blackout_windows": [],
+      "delay_windows": [],
+      "classification_accuracy": 0.9,
+      "classification_confidence": 0.9
+    }
+  ],
+  "tracking": {
+    "process_noise": 0.08,
+    "gate": 5.0,
+    "confirmation_hits": 3,
+    "timeout": 25.0,
+    "initial_velocity_std": 8.0,
+    "eoir_gate": 3.0
+  },
+  "metrics": {
+    "p": 2.0,
+    "cutoff": 100.0
+  },
+  "map_settings": {
+    "kind": "iberia"
+  }
+}

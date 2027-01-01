@@ -1,0 +1,120 @@
+{
+  "name": "Cartagena · objetivo rápido · hipótesis previa 100 kt",
+  "duration": 60.0,
+  "fusion_start": 0.0,
+  "truth_step": 1.0,
+  "seed": 20261115,
+  "epoch": "2026-01-01T00:00:00+00:00",
+  "origin_latitude": 37.58,
+  "origin_longitude": -0.983,
+  "origin_height": 0.0,
+  "vessels": [
+    {
+      "truth_id": "fast-example",
+      "initial_state": [
+        -300.0,
+        0.0,
+        -1000.0,
+        -51.44444444444445
+      ],
+      "identity": "224000101",
+      "classification": "Small boat",
+      "process_noise": 0.0,
+      "manoeuvres": [],
+      "display_name": "Objetivo rápido",
+      "ais_class": "B_SO"
+    }
+  ],
+  "sensors": [
+    {
+      "kind": "radar",
+      "name": "Radar Cartagena",
+      "enabled": true,
+      "node_id": "b77f1a60-e38b-5a2b-8d68-fd8860df38e1",
+      "east": 1854.733,
+      "north": 976.907,
+      "heading_deg": 220,
+      "period": 5,
+      "offset": 0.0,
+      "max_range_m": 8000,
+      "fov_deg": 270,
+      "bearing_std_deg": 0.3,
+      "range_std_m": 10.0,
+      "position_std_m": 8.0,
+      "loss_probability": 0.0,
+      "channel_loss_probability": 0.0,
+      "send_delay": 0.0,
+      "delay": 0.0,
+      "delay_jitter": 0.0,
+      "blackout_windows": [],
+      "delay_windows": [],
+      "classification_accuracy": 0.9,
+      "classification_confidence": 0.9
+    },
+    {
+      "kind": "ais",
+      "name": "Receptor AIS Cartagena",
+      "enabled": true,
+      "node_id": "1cf537c6-a5ae-53f2-9457-0704a7de9d2e",
+      "east": 132.454,
+      "north": 2663.731,
+      "heading_deg": 180,
+      "period": 5,
+      "offset": 0.0,
+      "max_range_m": 8000,
+      "fov_deg": 360,
+      "bearing_std_deg": 0.3,
+      "range_std_m": 10.0,
+      "position_std_m": 8.0,
+      "loss_probability": 0.0,
+      "channel_loss_probability": 0.0,
+      "send_delay": 0.0,
+      "delay": 0.0,
+      "delay_jitter": 0.0,
+      "blackout_windows": [],
+      "delay_windows": [],
+      "classification_accuracy": 0.9,
+      "classification_confidence": 0.9
+    },
+    {
+      "kind": "eoir",
+      "name": "EO/IR Cartagena",
+      "enabled": true,
+      "node_id": "80eb8b1a-7f8f-511d-b69b-979111902f2b",
+      "east": -1059.809,
+      "north": 1276.437,
+      "heading_deg": 150,
+      "period": 5,
+      "offset": 0.0,
+      "max_range_m": 8000,
+      "fov_deg": 100,
+      "bearing_std_deg": 0.4,
+      "range_std_m": 10.0,
+      "position_std_m": 8.0,
+      "loss_probability": 0.0,
+      "channel_loss_probability": 0.0,
+      "send_delay": 0.0,
+      "delay": 0.0,
+      "delay_jitter": 0.0,
+      "blackout_windows": [],
+      "delay_windows": [],
+      "classification_accuracy": 1,
+      "classification_confidence": 0.9
+    }
+  ],
+  "tracking": {
+    "process_noise": 0.08,
+    "gate": 5.0,
+    "confirmation_hits": 3,
+    "timeout": 25.0,
+    "initial_velocity_std": 25.722222222222225,
+    "eoir_gate": 3.0
+  },
+  "metrics": {
+    "p": 2.0,
+    "cutoff": 100.0
+  },
+  "map_settings": {
+    "kind": "iberia"
+  }
+}
